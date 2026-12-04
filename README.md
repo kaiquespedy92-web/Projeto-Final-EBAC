@@ -28,7 +28,7 @@ Foram analisadas três bases:
 
 [https://basedosdados.org/dataset/d8f20719-cd6b-41cb-8386-76ed91565a78?table=f394e394-ca9f-4a4e-81cb-6bf3dea9df67]
 
-Os dados foram disponibilizados através do portal do BigQuery no qual foi realizado o filtro dos dados referente ao ano de 2025, extração dos dados e criação de banco de dados para a exportar os dados via Python.
+Os dados foram disponibilizados através do portal do BigQuery.
 ---
 
 ### Tratamento e preparação
